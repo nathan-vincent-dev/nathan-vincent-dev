@@ -19,5 +19,3 @@ aspiring full stack dev.
 please hire me :sob:
 
 <br>
-<br>
-LeetCode: https://leetcode.com/u/everything_is_a_boolean/
