@@ -6,7 +6,7 @@
 
 <br>
 
-currently learning JavaScript/TypeScript, HTML and CSS
+currently learning JavaScript/TypeScript, HTML and CSS for a competition im doing
 
 as well as c++ for competitive programming.
 
@@ -15,7 +15,5 @@ planning on learning Rust and C later down the road.
 <br>
 
 aspiring full stack dev.
-
-please hire me :sob:
 
 <br>
