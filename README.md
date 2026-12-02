@@ -15,13 +15,12 @@
 
 ## Experience
 
-2 years of experience in Java, Lua, Python, LaTeX, and Swift.
+- 2 years of experience in Java, Lua, Python, LaTeX, and Swift.
 
-Currently learning JavaScript/TypeScript, Kotlin, HTML, and CSS for a competition I'm doing
+- Currently learning JavaScript/TypeScript, Kotlin, HTML, and CSS for a competition I'm doing,
+  as well as C++ for competitive programming.
 
-As well as C++ for competitive programming.
-
-Planning on learning Rust and C later down the road.
+- Planning on learning Rust and C later down the road.
 
 ## Interests & Info
 
