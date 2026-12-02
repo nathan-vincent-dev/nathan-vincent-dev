@@ -6,7 +6,7 @@
 
 <br>
 
-currently learning JavaScript/TypeScript, HTML and CSS for a competition im doing
+currently learning JavaScript/TypeScript, Kotlin, HTML, and CSS for a competition im doing
 
 as well as c++ for competitive programming.
 
