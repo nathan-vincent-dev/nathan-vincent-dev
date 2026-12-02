@@ -2,6 +2,8 @@
 
 ---
 
+## Experience
+
 2 years of experience in Java, Lua, Python, LaTeX, and Swift.
 
 <br>
@@ -12,8 +14,13 @@ as well as c++ for competitive programming.
 
 planning on learning Rust and C later down the road.
 
-<br>
+## Interests & Info
 
-aspiring full stack dev.
-
-<br>
+- IOS app developer (launching soon)
+- Game Dev
+- Competitive coder
+- Favorite language: C++
+- Operating System: Arch Linux (the goat)
+- CLI: Zsh
+- Text editor: Nvim (another goat)
+- Aspiring full stack dev
