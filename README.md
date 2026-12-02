@@ -1,5 +1,17 @@
 ### hey, nathan here.
 
+## What I'm currently working on
+
+- IOS app
+- Computer science business competition
+- Computer science/economics research paper
+- USACO
+- Codeforces
+- As well as a few side projects
+
+## Past projects
+
+- Game dev with Lua (2 years)
 
 ## Experience
 
@@ -7,11 +19,11 @@
 
 <br>
 
-currently learning JavaScript/TypeScript, Kotlin, HTML, and CSS for a competition im doing
+Currently learning JavaScript/TypeScript, Kotlin, HTML, and CSS for a competition im doing
 
-as well as c++ for competitive programming.
+As well as c++ for competitive programming.
 
-planning on learning Rust and C later down the road.
+Planning on learning Rust and C later down the road.
 
 ## Interests & Info
 
