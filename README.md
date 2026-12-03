@@ -7,6 +7,7 @@
 - Computer science/economics research paper
 - USACO
 - Codeforces
+- OmniVim Firefox extension
 - As well as a few side projects
 
 ## Past projects
